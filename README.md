@@ -13,8 +13,6 @@ A API foi construída com **Node.js**, **Express**, **TypeScript**, **Zod** e o 
 * **TypeScript**
 * **Zod** (validações de entrada)
 * **OpenAI API**
-* **CORS**
-* **TSX** (dev runner)
 
 ---
 
